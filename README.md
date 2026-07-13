@@ -1,6 +1,6 @@
           Name:Special Banda 
 ...................................................
-             About me:
+         About me:
 ...............................................
 I am an ICT student interested   in ui/ux design 
 
